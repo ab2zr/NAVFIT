@@ -1,4 +1,4 @@
-NAVFIT V10.22 HD — Pack PWA de test
+NAVFIT V10.22.1 HD — Pack PWA de test
 
 1. Avant mise à jour, exporter les données de l’ancienne version, de préférence en chiffré. Conserver cette copie hors de NAVFIT.
 2. Décompresser le ZIP. Téléverser tous les fichiers à la racine du dépôt NAVFIT existant, sans changer l’adresse. Conserver les crédits.
@@ -11,4 +11,6 @@ Coffre facultatif : AES-256-GCM et PBKDF2-SHA256 (600 000 itérations), phrase s
 
 La navigation PWA, la biométrie réelle et le cache doivent être validés sur un iPhone. Les animations anatomiques ne sont pas validées biomécaniquement de façon exhaustive. Les calculs de récupération sont indicatifs.
 
-VIDÉOS LOCALES (40) : conserver le dossier media/navfit22 et sa structure. Attendre la confirmation du cache, qui comprend maintenant toutes les vidéos. Dans Exercices, ouvrir un développé couché, le rameur ou les pompes ; tester en mode avion. La bibliothèque source comporte 143 vidéos ; seules les correspondances sélectionnées sont incluses. Variantes explicitement signalées. Les 40 clips originaux sont conservés sans réencodage (1280 × 720, 24 images/s). Cette édition HD utilise un nouveau cache ; laisser finir le téléchargement initial avant de passer hors ligne. Le modèle 3D reste inchangé.
+VIDÉOS LOCALES (40) : les 40 fichiers video-*.mp4 sont à la racine, au même niveau que index.html (aucun sous-dossier à importer). Attendre la confirmation du cache, qui comprend maintenant toutes les vidéos. Dans Exercices, ouvrir un développé couché, le rameur ou les pompes ; tester en mode avion. La bibliothèque source comporte 143 vidéos ; seules les correspondances sélectionnées sont incluses. Variantes explicitement signalées. Les 40 clips originaux sont conservés sans réencodage (1280 × 720, 24 images/s). Cette édition HD utilise un nouveau cache ; laisser finir le téléchargement initial avant de passer hors ligne. Le modèle 3D reste inchangé.
+
+Correction lecture : priorité au fichier MP4 complet depuis le cache, puis lecture directe si nécessaire. Sur GitHub, téléverser les 53 fichiers du ZIP en une seule fois à la racine. Ne pas supprimer les données de Safari pour forcer une mise à jour.

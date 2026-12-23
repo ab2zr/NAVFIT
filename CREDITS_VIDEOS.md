@@ -1,4 +1,4 @@
-# Vidéos de démonstration — NAVFIT 10.22
+# Vidéos de démonstration — NAVFIT 10.22.1
 
 Source : Workout Free Videos, https://github.com/namnq/workout-free-videos (archive fournie par le créateur de NAVFIT, commit 7b91c30325d1bda37258eba8727815705d5c22ef). Licence CC0 1.0 Universal déclarée dans le dépôt. Texte intégral joint dans LICENSE_VIDEOS_CC0.txt.
 
