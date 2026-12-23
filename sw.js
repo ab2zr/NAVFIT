@@ -1,0 +1,11 @@
+'use strict';
+const VERSION='navfit-v10.17-pwa-1';
+const PREFIX='navfit-pwa-';
+const CACHE=PREFIX+VERSION;
+const root=new URL('./',self.location.href);
+const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','pwa.js'];
+const appURL=new URL('index.html',root).href;
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(files.map(f=>new Request(new URL(f,root),{cache:'reload'})));})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
+self.addEventListener('message',event=>{if(event.data?.type==='ACTIVATE_NAVFIT')self.skipWaiting();});
+self.addEventListener('fetch',event=>{const r=event.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==root.origin||!u.pathname.startsWith(root.pathname))return;if(r.mode==='navigate'){event.respondWith((async()=>{const cache=await caches.open(CACHE);return await cache.match(appURL)||await fetch(r);})());return;}if(!files.some(f=>new URL(f,root).pathname===u.pathname))return;event.respondWith((async()=>{const cache=await caches.open(CACHE);return await cache.match(u.href)||await fetch(r);})());});

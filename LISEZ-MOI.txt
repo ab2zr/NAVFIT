@@ -1,0 +1,11 @@
+NAVFIT V10.17 — Pack PWA prêt à héberger
+
+1. Décompresser ce ZIP sur PC. Ne pas ouvrir index.html directement pour tester la PWA : le service worker exige HTTPS (ou localhost en développement).
+2. Créer un dépôt GitHub public. Importer tous les fichiers à la racine du dépôt, ensemble, sans les renommer. Le code sera visible publiquement. Ne pas importer de sauvegarde personnelle.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save. Ouvrir l’URL HTTPS affichée par GitHub Pages.
+4. Sur iPhone : ouvrir l’adresse dans Safari > Partager > Sur l’écran d’accueil > Ajouter (option Ouvrir comme app web si proposée). Ouvrir NAVFIT en ligne, puis dans le profil ouvrir « Installation et mode hors connexion » et vérifier le cache.
+5. Tester en mode avion : fermer, rouvrir, consulter les exercices et l’anatomie, valider une série, enregistrer une séance, redémarrer puis vérifier l’historique.
+6. Importer le JSON exporté depuis le lecteur HTML si nécessaire : les données de l’ancienne application locale ne migrent pas automatiquement.
+7. Pour mettre à jour : modifier index.html et VERSION dans sw.js et republier les fichiers. Le service worker attend le changement de version; l’interface de mise à jour est accessible via le profil. Ne pas changer le dépôt ou l’adresse si l’on veut garder l’origine de stockage. Exporter d’abord l’historique. Une mise à jour peut nécessiter la fermeture des autres fenêtres de NAVFIT.
+
+Ce pack n’est pas publié. L’installation, le cache et le stockage doivent être testés sur le téléphone réel; le système peut supprimer des données locales. L’app ne synchronise pas les données entre utilisateurs. Le code de la version PWA reste public sur GitHub Pages avec un dépôt gratuit public. Le modèle anatomique est crédité dans l’application et CREDITS_MODELE.md. Les animations et conseils restent pédagogiques, non médicaux.
