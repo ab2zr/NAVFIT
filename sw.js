@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='navfit-v10.17-pwa-1';
+const VERSION='navfit-v10.19.1-pwa-1';
 const PREFIX='navfit-pwa-';
 const CACHE=PREFIX+VERSION;
 const root=new URL('./',self.location.href);
