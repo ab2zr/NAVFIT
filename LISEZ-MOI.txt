@@ -1,4 +1,4 @@
-NAVFIT V10.20.2 — Pack PWA de test
+NAVFIT V10.22 HD — Pack PWA de test
 
 1. Avant mise à jour, exporter les données de l’ancienne version, de préférence en chiffré. Conserver cette copie hors de NAVFIT.
 2. Décompresser le ZIP. Téléverser tous les fichiers à la racine du dépôt NAVFIT existant, sans changer l’adresse. Conserver les crédits.
@@ -10,3 +10,5 @@ NAVFIT V10.20.2 — Pack PWA de test
 Coffre facultatif : AES-256-GCM et PBKDF2-SHA256 (600 000 itérations), phrase secrète de 14 caractères minimum. Le code 4/6 chiffres ou Face ID protège uniquement l’interface hors coffre ; il ne déchiffre pas le coffre. Sans la phrase, pas de récupération. Une sauvegarde chiffrée indépendante est essentielle. Les sauvegardes courantes sont asynchrones : attendre la confirmation de stockage avant fermeture. Ne pas ouvrir simultanément plusieurs onglets pour modifier le coffre. Pas d’audit de sécurité indépendant ; ne pas saisir de données opérationnelles sensibles.
 
 La navigation PWA, la biométrie réelle et le cache doivent être validés sur un iPhone. Les animations anatomiques ne sont pas validées biomécaniquement de façon exhaustive. Les calculs de récupération sont indicatifs.
+
+VIDÉOS LOCALES (40) : conserver le dossier media/navfit22 et sa structure. Attendre la confirmation du cache, qui comprend maintenant toutes les vidéos. Dans Exercices, ouvrir un développé couché, le rameur ou les pompes ; tester en mode avion. La bibliothèque source comporte 143 vidéos ; seules les correspondances sélectionnées sont incluses. Variantes explicitement signalées. Les 40 clips originaux sont conservés sans réencodage (1280 × 720, 24 images/s). Cette édition HD utilise un nouveau cache ; laisser finir le téléchargement initial avant de passer hors ligne. Le modèle 3D reste inchangé.

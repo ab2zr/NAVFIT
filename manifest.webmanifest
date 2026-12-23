@@ -2,7 +2,7 @@
   "id": "./",
   "name": "NAVFIT — Entraînement, performance, évolution",
   "short_name": "NAVFIT",
-  "description": "Carnet sportif et coach local hors connexion.",
+  "description": "Carnet sportif, vidéos et coach local hors connexion.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
