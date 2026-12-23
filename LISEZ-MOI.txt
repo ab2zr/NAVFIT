@@ -21,6 +21,8 @@ V10.30.1 — Mises à jour automatiques : première migration depuis V10.30 à a
 
 V10.30.3 — 12 nouvelles illustrations IA (63/77). Les 14 autres conservent leurs visuels de secours. Les illustrations IA sont indicatives ; utiliser les vidéos et les conseils pour la technique.
 
-V10.32.1 — 14 nouvelles illustrations IA (77/77). Les 51 premières puis les 12 suivantes sont conservées. Images fixes indicatives, dont certaines montrent une seule phase du geste ; suivre les conseils et, lorsqu’elle existe, la vidéo.
+V10.32.3 — 14 nouvelles illustrations IA (77/77). Les 51 premières puis les 12 suivantes sont conservées. Images fixes indicatives, dont certaines montrent une seule phase du geste ; suivre les conseils et, lorsqu’elle existe, la vidéo.
 
-V10.32.1 : portrait du coach recadre et dimensions harmonisees.
+V10.32.3 : portrait du coach recadre et dimensions harmonisees.
+
+V10.32.3 : seance libre, validation des series, minuteur sous la serie, theme jour et carte de partage.
