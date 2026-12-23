@@ -1,9 +1,12 @@
-NAVFIT 10.19.1 — mise à jour PWA
+NAVFIT V10.20.2 — Pack PWA de test
 
-1. Exporter son historique (de préférence chiffré).
-2. Décompresser et téléverser tous les fichiers à la racine du dépôt NAVFIT existant, sans changer l’URL.
-3. Valider les modifications et attendre la fin du déploiement.
-4. Dans l’application en ligne, fermer les anciennes fenêtres ou utiliser Profil > Installation et mode hors connexion > Appliquer la mise à jour lorsque proposé. Ne pas interrompre une séance.
-5. Tester en mode avion et vérifier les données avant diffusion.
+1. Avant mise à jour, exporter les données de l’ancienne version, de préférence en chiffré. Conserver cette copie hors de NAVFIT.
+2. Décompresser le ZIP. Téléverser tous les fichiers à la racine du dépôt NAVFIT existant, sans changer l’adresse. Conserver les crédits.
+3. Valider les modifications et vérifier le déploiement GitHub Pages.
+4. Sur iPhone connecté, ouvrir NAVFIT puis Profil > Installation, cache et mises à jour. Appliquer la mise à jour uniquement hors séance, si proposée. Le cache est vérifié depuis l’onglet. Fermer puis rouvrir l’application si nécessaire.
+5. Tester en mode avion et vérifier le profil, l’historique, les séances et les exports avant diffusion.
+6. Page vitrine : https://ab2zr.github.io/NAVFIT/presentation.html (disponible après publication).
 
-Le code local est indépendant des exports. Face ID ou code appareil via WebAuthn dépend du navigateur et de l’appareil, ne chiffre pas le stockage. Sur GitHub Pages, l’hébergement reçoit les requêtes des visiteurs mais NAVFIT ne téléverse pas leurs entraînements. Respecter les crédits et licences du mannequin.
+Coffre facultatif : AES-256-GCM et PBKDF2-SHA256 (600 000 itérations), phrase secrète de 14 caractères minimum. Le code 4/6 chiffres ou Face ID protège uniquement l’interface hors coffre ; il ne déchiffre pas le coffre. Sans la phrase, pas de récupération. Une sauvegarde chiffrée indépendante est essentielle. Les sauvegardes courantes sont asynchrones : attendre la confirmation de stockage avant fermeture. Ne pas ouvrir simultanément plusieurs onglets pour modifier le coffre. Pas d’audit de sécurité indépendant ; ne pas saisir de données opérationnelles sensibles.
+
+La navigation PWA, la biométrie réelle et le cache doivent être validés sur un iPhone. Les animations anatomiques ne sont pas validées biomécaniquement de façon exhaustive. Les calculs de récupération sont indicatifs.
