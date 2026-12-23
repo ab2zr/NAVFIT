@@ -1,4 +1,4 @@
-NAVFIT V10.22.1 HD — Pack PWA de test
+NAVFIT V10.30.3 HD — Pack PWA de test
 
 1. Avant mise à jour, exporter les données de l’ancienne version, de préférence en chiffré. Conserver cette copie hors de NAVFIT.
 2. Décompresser le ZIP. Téléverser tous les fichiers à la racine du dépôt NAVFIT existant, sans changer l’adresse. Conserver les crédits.
@@ -14,3 +14,11 @@ La navigation PWA, la biométrie réelle et le cache doivent être validés sur 
 VIDÉOS LOCALES (40) : les 40 fichiers video-*.mp4 sont à la racine, au même niveau que index.html (aucun sous-dossier à importer). Attendre la confirmation du cache, qui comprend maintenant toutes les vidéos. Dans Exercices, ouvrir un développé couché, le rameur ou les pompes ; tester en mode avion. La bibliothèque source comporte 143 vidéos ; seules les correspondances sélectionnées sont incluses. Variantes explicitement signalées. Les 40 clips originaux sont conservés sans réencodage (1280 × 720, 24 images/s). Cette édition HD utilise un nouveau cache ; laisser finir le téléchargement initial avant de passer hors ligne. Le modèle 3D reste inchangé.
 
 Correction lecture : priorité au fichier MP4 complet depuis le cache, puis lecture directe si nécessaire. Sur GitHub, téléverser les 53 fichiers du ZIP en une seule fois à la racine. Ne pas supprimer les données de Safari pour forcer une mise à jour.
+
+V10.30 : le minuteur de repos et de cardio est calculé à partir de son horodatage. L’alerte sonore dépend de l’autorisation audio et de l’activité du navigateur. Les activités en direct et widgets d’écran verrouillé iOS nécessitent une application native. Ne pas effacer les données du navigateur avant une mise à jour.
+
+V10.30.1 — Mises à jour automatiques : première migration depuis V10.30 à appliquer manuellement hors séance ou en fermant toutes les fenêtres puis rouvrant NAVFIT. Ensuite, contrôle au lancement, au retour en ligne/au premier plan et toutes les 15 minutes quand l’application est visible. Téléchargement en tâche de service worker, réutilisation des ressources identiques après vérification SHA-256. Activation automatique à l’accueil après 30 secondes sans interaction (vérification toutes les 15 secondes), après sauvegarde confirmée, sans séance ni coffre verrouillé, ou par le cycle normal à la fermeture de toutes les fenêtres. L’activation forcée est reportée si plusieurs fenêtres NAVFIT sont ouvertes. Sur iOS aucune garantie de tâche lorsque l’application est fermée ou suspendue. Le réglage désactive les vérifications et activations forcées automatiques de NAVFIT, mais pas le cycle natif du navigateur. Les futures publications doivent modifier la version du cache ET recalculer les empreintes des fichiers dans sw.js (y compris index.html et pwa.js), puis publier l’intégralité du lot.
+
+V10.30.3 — 12 nouvelles illustrations IA (63/77). Les 14 autres conservent leurs visuels de secours. Les illustrations IA sont indicatives ; utiliser les vidéos et les conseils pour la technique.
+
+V10.31 — 14 nouvelles illustrations IA (77/77). Les 51 premières puis les 12 suivantes sont conservées. Images fixes indicatives, dont certaines montrent une seule phase du geste ; suivre les conseils et, lorsqu’elle existe, la vidéo.
