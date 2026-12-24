@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "NAVFIT — Entraînement, performance, évolution",
+  "name": "NAVFIT · Carnet de sport",
   "short_name": "NAVFIT",
-  "description": "Carnet sportif, vidéos et coach local hors connexion.",
+  "description": "Séances, coach et carnet personnel hors ligne. Vidéos HD téléchargeables avant le départ.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#071b2f",
-  "theme_color": "#071b2f",
+  "background_color": "#F4F0E7",
+  "theme_color": "#10243A",
   "icons": [
     {
       "src": "icon-192.png",
@@ -21,6 +21,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
