@@ -1,37 +1,25 @@
-NAVFIT 10.35.3 HD   •   Installation et préparation avant le départ
-Designed by Amin Abouri
+NAVFIT V10.36.6 — Illustrations complémentaires
+7 images supplémentaires (44 au total depuis V10.36.0). Le leg curl assis conserve sa fiche et son visuel générique : la génération spécifique montrait un placement incorrect du rouleau. Les illustrations ne sont pas validées biomécaniquement.
 
-1. Avant la mise en ligne
+NAVFIT V10.36.5 — Illustrations complémentaires
+7 images supplémentaires (37 au total depuis V10.36.0). 8 nouvelles fiches restent sans illustration individuelle : leg curl assis, high row, fente bulgare, soulevé de terre conventionnel, front squat, rowing haltères avec appui poitrine, curl pupitre EZ, pull-over allongé à la poulie. Les illustrations ne sont pas validées biomécaniquement.
 
-Dans ta version actuelle, ouvre le profil, puis les sauvegardes. Exporte ton carnet, de préférence sous forme chiffrée, et conserve ta phrase secrète. Le cache des fichiers ne remplace jamais une sauvegarde de tes séances.
+NAVFIT V10.36.4 — Illustrations des machines
+7 images IA supplémentaires (30 au total depuis V10.36.0). 15 illustrations restent à réaliser. Les illustrations ne sont pas validées biomécaniquement.
 
-2. Pour le propriétaire du site
+NAVFIT V10.36.3 — Illustrations des machines
+9 images IA supplémentaires (23 au total depuis V10.36.0) intégrées hors ligne. Les visuels du leg curl assis et des mollets à la presse restent écartés.
 
-Décompresse cette archive. Dans le dépôt ab2zr/NAVFIT, ouvre le dossier actuellement publié par GitHub Pages. Conserve une copie de la version précédente. Place le CONTENU du dossier NAVFIT au même niveau que le fichier index.html existant. Ne crée pas un second dossier NAVFIT. Laisse en place les autres pages, le QR code et les fichiers de configuration. Ne publie aucune sauvegarde personnelle.
+NAVFIT V10.36.2 — Illustrations des machines
+7 images IA supplémentaires (14 au total depuis V10.36.0) intégrées hors ligne. Les visuels du leg curl assis et des mollets à la presse restent écartés.
 
-Mets en ligne l’ensemble des fichiers en une seule modification. Conserve les noms et les octets d’origine, y compris les fins de ligne. Les 40 fichiers MP4 sont identiques à ceux de la version 10.32.3. Si tu utilises Git sous Windows, évite toute conversion automatique des fins de ligne. Le nouveau code de la PWA est intégré à index.html. L’ancien pwa.js est inutilisé par cette version.
+NAVFIT V10.36.1 — Illustrations des machines
+7 images IA intégrées hors ligne. Les visuels du leg curl assis et des mollets à la presse sont écartés car la posture ou la machine ne correspond pas suffisamment.
 
-Les fichiers sont prévus pour une adresse HTTPS. Ouvrir directement index.html depuis le ZIP ne permet pas l’installation. Le navigateur doit pouvoir lire le manifeste et exécuter sw.js sur le même site. Les empreintes SHA-256 contrôlent la cohérence des fichiers téléchargés. Elles ne prouvent pas l’identité de l’éditeur. Les en-têtes HTTP restent gérés par l’hébergeur.
+NAVFIT V10.36.0 — Smart Equipment
 
-3. Installer ou mettre à jour sur le téléphone
+122 mouvements, dont 45 nouvelles fiches. Les 40 vidéos précédentes sont conservées.
+Les clips supplémentaires n'ont pas été téléchargés dans cet environnement (accès réseau binaire indisponible). Les fiches sans clip sont signalées ; aucune fausse correspondance n'est créée.
+Le kit d'import séparé permet de télécharger le dépôt CC0 Workout Free Videos et d'intégrer jusqu'à 28 vidéos correspondantes, après contrôle SHA-256, sans changer les identifiants existants.
 
-Après publication, ouvre https://ab2zr.github.io/NAVFIT/ avec une connexion stable. Si NAVFIT est déjà installée, ouvre-la en ligne et termine toute séance avant de vérifier les mises à jour. Ferme les autres fenêtres NAVFIT. Rouvre depuis l’icône et vérifie que le profil affiche 10.35.3. Évite de désinstaller l’application ou d’effacer les données du site.
-
-Sur iPhone, ouvre le site dans Safari, touche Partager puis « Sur l’écran d’accueil ». Active l’ouverture comme app web si cette option est proposée, puis touche Ajouter. Sur Android, utilise le menu du navigateur et choisis l’installation ou l’ajout à l’écran d’accueil.
-
-Ouvre NAVFIT depuis son icône. Si ton carnet était dans un fichier HTML local ou un autre navigateur, importe ta sauvegarde depuis les réglages. Vérifie ton profil et ton historique.
-
-4. Avant de passer en mode avion
-
-Dans l’accueil, touche « Préparer le mode hors ligne ». Attends « Application disponible hors ligne ». Si le compteur est inférieur à 40, télécharge les vidéos manquantes et laisse NAVFIT ouverte. Compte environ 15 Mo pour l’application et 17,7 Mo pour le pack HD complet, hors espace temporaire de mise à jour.
-
-Vérifie que le compteur indique 40 / 40. Passe en mode avion, ferme puis rouvre l’application. Teste une fiche, la lecture d’une vidéo HD et le minuteur avant le départ. Réactive le réseau si une partie manque. Le système peut libérer le cache en cas de manque d’espace. Le retrait des vidéos depuis NAVFIT conserve le carnet.
-
-Les bips dépendent des autorisations, du mode sonore et de la suspension par le système. Leur fonctionnement écran verrouillé doit être essayé sur ton téléphone. Pour un signal indispensable, prévois un minuteur système.
-
-
-10.33.4 : les séries validées passent au bleu saphir le jour et à l’ambre la nuit. Le coach dispose d’un menu Questions approfondies, avec 40 040 formulations supplémentaires générées à partir de 13 thèmes et 10 situations pour 77 exercices.
-
-10.35.2 : nouveau logo et icônes. Les icônes déjà épinglées peuvent rester en cache selon le système. Sauvegarder les données avant toute réinstallation.
-
-10.35.3 : mises à jour automatiques par défaut lorsque NAVFIT est ouverte, contrôle à la reprise et toutes les 5 minutes. Si l’ancienne version affiche encore « Appliquer et rouvrir », utilise ce bouton une dernière fois ou ferme toutes les fenêtres puis rouvre l’application. Les versions suivantes pourront s’activer automatiquement hors séance, hors saisie et après sauvegarde. Les fenêtres multiples, le coffre verrouillé et une séance en cours différeront l’activation. Les vidéos déjà mises en cache et le carnet ne sont pas effacés. Sur iOS, aucune garantie de mise à jour quand l’app est fermée. En cas d’échec de téléchargement ou d’intégrité, le service worker précédent reste actif. Un ancien cache est conservé, mais il n’y a pas de retour arrière automatique après un bug applicatif. La version HTML autonome ne peut pas se mettre à jour automatiquement depuis un fichier local.
+Déploiement : sauvegarder les données, puis publier le contenu de NAVFIT/ au même emplacement GitHub Pages que l'ancienne version. Ouvrir NAVFIT en ligne pour laisser le service worker installer la version ; télécharger les vidéos pour usage hors ligne.
