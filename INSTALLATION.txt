@@ -1,4 +1,4 @@
-NAVFIT V12.0.2 — PWA, mises à jour automatiques
+NAVFIT V12.0.3 — PWA, mises à jour automatiques
 
 1. Exporter une sauvegarde de ses données NAVFIT.
 2. Décompresser ce ZIP. Publier le CONTENU du dossier NAVFIT à la racine du dépôt GitHub Pages existant, en conservant la même URL. Remplacer index.html et sw.js ensemble. Les 40 fichiers MP4 doivent être présents, avec les icônes et le manifeste. Ne pas publier le ZIP lui-même.
