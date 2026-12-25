@@ -1,11 +1,11 @@
-NAVFIT V12.0.1 — Correctif publication GitHub
+NAVFIT V12.0.2 — PWA, mises à jour automatiques
 
-1. Sauvegarder les données depuis NAVFIT.
-2. Décompresser. Dans GitHub, ouvrir le dépôt ab2zr/NAVFIT, branche main (ou la branche réellement configurée pour Pages).
-3. Add file > Upload files : sélectionner tous les fichiers DANS le dossier NAVFIT, pas le dossier ni le ZIP. Remplacer index.html, sw.js, manifest.webmanifest, les icônes et les 40 MP4 dans le même commit. Conserver .nojekyll existant, les autres fichiers historiques et pwa.js.
-4. Commit changes. Vérifier le succès dans Actions.
-5. Fermer les autres fenêtres NAVFIT, ouvrir l'icône installée avec Internet, terminer la séance en cours. Dans les réglages, appliquer la mise à jour si disponible. Si elle reste en attente, fermer toutes les fenêtres NAVFIT puis relancer. Ne pas supprimer l'application ni effacer ses données.
-6. Confirmer V12.0.1 dans les réglages, attendre la confirmation hors connexion, tester mode avion.
+1. Exporter une sauvegarde de ses données NAVFIT.
+2. Décompresser ce ZIP. Publier le CONTENU du dossier NAVFIT à la racine du dépôt GitHub Pages existant, en conservant la même URL. Remplacer index.html et sw.js ensemble. Les 40 fichiers MP4 doivent être présents, avec les icônes et le manifeste. Ne pas publier le ZIP lui-même.
+3. Vérifier la réussite du déploiement GitHub Pages.
+4. Transition depuis une ancienne version : fermer toutes les fenêtres NAVFIT (Safari et PWA), puis rouvrir en ligne. L'ancienne version peut encore demander une activation manuelle une seule fois si elle reste ouverte. Ne pas supprimer l'application ni effacer le stockage.
+5. À partir de la V12.0.2 : vérification à l'ouverture, au retour au premier plan et toutes les 5 minutes au premier plan, téléchargement automatique et vérification SHA-256. Redémarrage automatique uniquement sur l'accueil (ou à l'inscription sans saisie), après sauvegarde, sans séance en cours ni fenêtre modale, si le carnet est déverrouillé et une seule fenêtre est ouverte. Si plusieurs fenêtres ou une séance sont ouvertes, l'installation est différée.
+6. Les vidéos sont automatiquement mises en cache avec l'application. Les vidéos inchangées sont réutilisées si le cache précédent est encore présent et que leur empreinte correspond. Le profil indique l'état du mode hors ligne ; aucune option de téléchargement manuel.
+7. Vérifier « Prêt hors connexion » puis tester en mode avion avant une mission. Les restrictions de stockage iOS restent applicables.
 
-Correctif : index.html sous 25 Mio, 40 MP4 originaux séparés, SHA-256 du cache et CSP recalculés, vérification à l'ouverture et toutes les 5 minutes au premier plan, annonce de disponibilité hors séance, réponses partielles vidéo hors ligne. Aucune modification du moteur sportif ni de la clé de stockage.
-Les tests locaux ne remplacent pas un test de déploiement GitHub Pages et iOS.
+Aucun changement des données sportives, du format de sauvegarde ou de l'URL de l'application. Les mises à jour nécessitent une connexion Internet ; elles ne sont pas garanties en arrière-plan lorsque l'application est fermée.
