@@ -1,25 +1,11 @@
-NAVFIT V10.36.6 — Illustrations complémentaires
-7 images supplémentaires (44 au total depuis V10.36.0). Le leg curl assis conserve sa fiche et son visuel générique : la génération spécifique montrait un placement incorrect du rouleau. Les illustrations ne sont pas validées biomécaniquement.
+NAVFIT V12.0.0 — Stable Candidate PWA
 
-NAVFIT V10.36.5 — Illustrations complémentaires
-7 images supplémentaires (37 au total depuis V10.36.0). 8 nouvelles fiches restent sans illustration individuelle : leg curl assis, high row, fente bulgare, soulevé de terre conventionnel, front squat, rowing haltères avec appui poitrine, curl pupitre EZ, pull-over allongé à la poulie. Les illustrations ne sont pas validées biomécaniquement.
+1. Avant mise à jour : exporte une sauvegarde de ton carnet (chiffrée si nécessaire).
+2. Décompresse ce ZIP. Dans le dépôt GitHub Pages existant, publie le CONTENU du dossier NAVFIT/ au même emplacement que l’index.html actuel (pas un dossier NAVFIT imbriqué). Remplace index.html, sw.js, manifest.webmanifest et les icônes. Conserve les anciens fichiers MP4 si nécessaire pour les anciennes versions. Ne modifie pas les fichiers après génération : le service worker vérifie leurs SHA-256.
+3. Après publication, ouvre https://ab2zr.github.io/NAVFIT/ avec Internet. Si l’ancienne version reste visible, vérifie les mises à jour depuis ses réglages et ferme les autres fenêtres. Termine toute séance avant une mise à jour.
+4. Sur iPhone : Safari > Partager > Sur l’écran d’accueil (si déjà installé, conserve l’icône existante). Lance NAVFIT depuis cette icône en ligne. Profil > Installation & mode hors ligne > PWA · stockage · mises à jour. Attends « Prêt hors connexion ».
+5. Active le mode avion, ferme et relance NAVFIT, teste une fiche, une vidéo, le coach et l’anatomie. Le cache peut être évincé par le système ; garde une sauvegarde indépendante.
 
-NAVFIT V10.36.4 — Illustrations des machines
-7 images IA supplémentaires (30 au total depuis V10.36.0). 15 illustrations restent à réaliser. Les illustrations ne sont pas validées biomécaniquement.
+La V12 embarque tous ses médias dans index.html (~45 Mo) : pas de téléchargement vidéo séparé nécessaire. Première installation et mises à jour nécessitent une connexion HTTPS. Les données existantes utilisent la même clé de stockage, mais Safari et PWA peuvent avoir des stockages distincts selon les circonstances ; importer une sauvegarde si nécessaire. Les mises à jour sont vérifiées et leur activation peut être déclenchée hors séance dans les réglages. Ne pas effacer les données du site pour forcer une mise à jour.
 
-NAVFIT V10.36.3 — Illustrations des machines
-9 images IA supplémentaires (23 au total depuis V10.36.0) intégrées hors ligne. Les visuels du leg curl assis et des mollets à la presse restent écartés.
-
-NAVFIT V10.36.2 — Illustrations des machines
-7 images IA supplémentaires (14 au total depuis V10.36.0) intégrées hors ligne. Les visuels du leg curl assis et des mollets à la presse restent écartés.
-
-NAVFIT V10.36.1 — Illustrations des machines
-7 images IA intégrées hors ligne. Les visuels du leg curl assis et des mollets à la presse sont écartés car la posture ou la machine ne correspond pas suffisamment.
-
-NAVFIT V10.36.0 — Smart Equipment
-
-122 mouvements, dont 45 nouvelles fiches. Les 40 vidéos précédentes sont conservées.
-Les clips supplémentaires n'ont pas été téléchargés dans cet environnement (accès réseau binaire indisponible). Les fiches sans clip sont signalées ; aucune fausse correspondance n'est créée.
-Le kit d'import séparé permet de télécharger le dépôt CC0 Workout Free Videos et d'intégrer jusqu'à 28 vidéos correspondantes, après contrôle SHA-256, sans changer les identifiants existants.
-
-Déploiement : sauvegarder les données, puis publier le contenu de NAVFIT/ au même emplacement GitHub Pages que l'ancienne version. Ouvrir NAVFIT en ligne pour laisser le service worker installer la version ; télécharger les vidéos pour usage hors ligne.
+Contrôles effectués : intégrité des blocs d’origine et des médias, SHA-256 CSP et cache, dimensions des icônes, syntaxe JavaScript. Le navigateur de test a bloqué l’accès au serveur local (ERR_BLOCKED_BY_ADMINISTRATOR), donc l’installation réelle du service worker, le démarrage hors ligne et le comportement iOS ne sont pas validés. Candidat à tester avant diffusion.
