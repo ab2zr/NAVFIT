@@ -1,7 +1,7 @@
 /* NAVFIT · fichiers statiques uniquement. L'index et chaque ressource sont vérifiés avant installation. */
 'use strict';
 const ROOT=new URL('./',self.location.href);
-const SHELL={"index.html": "df15f255e020a5685ccb63385e37420229c17a503310b3da015c139d8056e5a0", "manifest.webmanifest": "7d0497441cc02550bcd18edd7211cc46d8d198aa746f8d6d202dad8ec99ae009", "apple-touch-icon.png": "0996acd1211e79d23cb3cda6088e41337a3f3cd835ea1162e5fffaee70d72835", "icon-192.png": "b04b3fddd43dec9b8c235eb51f3ec9ba23a7dcb1d333de306cdd4b4f52205bb6", "icon-512.png": "a6548a70a94ebaaf81af3d1264d385026fd9d3c6867ee96b86bd0fb862d33e1c", "maskable-512.png": "a49fa70238b8526536d8d94c063fe568d515df8896dc2d2031350dea7e7f05f1"}, VERSION='11.0.4-143dd7ef2f98';
+const SHELL={"index.html": "eeb1788637e8ac93880e4c51b4a4568ffb45762ebd03c8af63d528bd6a6b680e", "manifest.webmanifest": "7d0497441cc02550bcd18edd7211cc46d8d198aa746f8d6d202dad8ec99ae009", "apple-touch-icon.png": "0996acd1211e79d23cb3cda6088e41337a3f3cd835ea1162e5fffaee70d72835", "icon-192.png": "b04b3fddd43dec9b8c235eb51f3ec9ba23a7dcb1d333de306cdd4b4f52205bb6", "icon-512.png": "a6548a70a94ebaaf81af3d1264d385026fd9d3c6867ee96b86bd0fb862d33e1c", "maskable-512.png": "a49fa70238b8526536d8d94c063fe568d515df8896dc2d2031350dea7e7f05f1"}, VERSION='11.0.8-c56b4517e041';
 const PREFIX='navfit-core:'+ROOT.pathname+':',CORE=PREFIX+VERSION;
 const url=file=>new URL(file,ROOT).href;
 async function verified(r,name){
