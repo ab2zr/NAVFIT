@@ -1,8 +1,7 @@
 {
   "id": "./",
-  "name": "NAVFIT · Carnet de sport",
+  "name": "NAVFIT — Entraînement, performance, évolution",
   "short_name": "NAVFIT",
-  "description": "Séances, coach et carnet personnel hors ligne. Vidéos HD téléchargeables avant le départ.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
@@ -21,12 +20,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }

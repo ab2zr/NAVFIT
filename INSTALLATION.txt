@@ -1,11 +1,11 @@
-NAVFIT V12.0.0 — Stable Candidate PWA
+NAVFIT V12.0.1 — Correctif publication GitHub
 
-1. Avant mise à jour : exporte une sauvegarde de ton carnet (chiffrée si nécessaire).
-2. Décompresse ce ZIP. Dans le dépôt GitHub Pages existant, publie le CONTENU du dossier NAVFIT/ au même emplacement que l’index.html actuel (pas un dossier NAVFIT imbriqué). Remplace index.html, sw.js, manifest.webmanifest et les icônes. Conserve les anciens fichiers MP4 si nécessaire pour les anciennes versions. Ne modifie pas les fichiers après génération : le service worker vérifie leurs SHA-256.
-3. Après publication, ouvre https://ab2zr.github.io/NAVFIT/ avec Internet. Si l’ancienne version reste visible, vérifie les mises à jour depuis ses réglages et ferme les autres fenêtres. Termine toute séance avant une mise à jour.
-4. Sur iPhone : Safari > Partager > Sur l’écran d’accueil (si déjà installé, conserve l’icône existante). Lance NAVFIT depuis cette icône en ligne. Profil > Installation & mode hors ligne > PWA · stockage · mises à jour. Attends « Prêt hors connexion ».
-5. Active le mode avion, ferme et relance NAVFIT, teste une fiche, une vidéo, le coach et l’anatomie. Le cache peut être évincé par le système ; garde une sauvegarde indépendante.
+1. Sauvegarder les données depuis NAVFIT.
+2. Décompresser. Dans GitHub, ouvrir le dépôt ab2zr/NAVFIT, branche main (ou la branche réellement configurée pour Pages).
+3. Add file > Upload files : sélectionner tous les fichiers DANS le dossier NAVFIT, pas le dossier ni le ZIP. Remplacer index.html, sw.js, manifest.webmanifest, les icônes et les 40 MP4 dans le même commit. Conserver .nojekyll existant, les autres fichiers historiques et pwa.js.
+4. Commit changes. Vérifier le succès dans Actions.
+5. Fermer les autres fenêtres NAVFIT, ouvrir l'icône installée avec Internet, terminer la séance en cours. Dans les réglages, appliquer la mise à jour si disponible. Si elle reste en attente, fermer toutes les fenêtres NAVFIT puis relancer. Ne pas supprimer l'application ni effacer ses données.
+6. Confirmer V12.0.1 dans les réglages, attendre la confirmation hors connexion, tester mode avion.
 
-La V12 embarque tous ses médias dans index.html (~45 Mo) : pas de téléchargement vidéo séparé nécessaire. Première installation et mises à jour nécessitent une connexion HTTPS. Les données existantes utilisent la même clé de stockage, mais Safari et PWA peuvent avoir des stockages distincts selon les circonstances ; importer une sauvegarde si nécessaire. Les mises à jour sont vérifiées et leur activation peut être déclenchée hors séance dans les réglages. Ne pas effacer les données du site pour forcer une mise à jour.
-
-Contrôles effectués : intégrité des blocs d’origine et des médias, SHA-256 CSP et cache, dimensions des icônes, syntaxe JavaScript. Le navigateur de test a bloqué l’accès au serveur local (ERR_BLOCKED_BY_ADMINISTRATOR), donc l’installation réelle du service worker, le démarrage hors ligne et le comportement iOS ne sont pas validés. Candidat à tester avant diffusion.
+Correctif : index.html sous 25 Mio, 40 MP4 originaux séparés, SHA-256 du cache et CSP recalculés, vérification à l'ouverture et toutes les 5 minutes au premier plan, annonce de disponibilité hors séance, réponses partielles vidéo hors ligne. Aucune modification du moteur sportif ni de la clé de stockage.
+Les tests locaux ne remplacent pas un test de déploiement GitHub Pages et iOS.
